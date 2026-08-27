@@ -1,0 +1,108 @@
+body {
+  font-family: "Microsoft YaHei", sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #243342;
+}
+
+header {
+  background: #0e4d6e;
+  color: #fff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+nav a {
+  color: #cfe7f3;
+  margin-left: 14px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px 24px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  padding: 16px 20px;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.stat {
+  background: #eef4f8;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.stat .label {
+  font-size: 12px;
+  color: #5b7282;
+}
+
+.stat .value {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.actions button {
+  margin: 6px 8px 0 0;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #0e4d6e;
+  color: #fff;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #146a94;
+}
+
+.ok {
+  color: #1d8a3c;
+  font-weight: 600;
+}
+
+.bad {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+pre {
+  background: #f7f9fa;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
