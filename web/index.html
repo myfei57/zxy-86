@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>UHTLine 产线总览</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>UHTLine 乳品灭菌与无菌灌装控制平台</h1>
+    <nav>
+      <a href="/">总览</a>
+      <a href="/uht">灭菌段</a>
+      <a href="/tanks">无菌罐</a>
+      <a href="/cleaning">清洗</a>
+      <a href="/alarms">告警</a>
+    </nav>
+  </header>
+  <main>
+    <section id="state-panel" class="card">
+      <h2>实时状态</h2>
+      <div id="state-grid" class="grid">加载中...</div>
+    </section>
+    <section id="alarm-panel" class="card">
+      <h2>告警列表</h2>
+      <ul id="alarm-list"></ul>
+    </section>
+  </main>
+  <script src="/assets/app.js"></script>
+  <script>window.UHTLine.renderOverview();</script>
+</body>
+</html>

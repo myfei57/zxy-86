@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>UHTLine 告警</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>告警与审计</h1>
+    <nav>
+      <a href="/">总览</a>
+      <a href="/uht">灭菌段</a>
+      <a href="/tanks">无菌罐</a>
+      <a href="/cleaning">清洗</a>
+      <a href="/alarms">告警</a>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <h2>当前告警</h2>
+      <ul id="alarm-table"></ul>
+    </section>
+    <section class="card">
+      <h2>审计记录</h2>
+      <pre id="audit-table">加载中...</pre>
+    </section>
+  </main>
+  <script src="/assets/app.js"></script>
+  <script>UHTLine.renderAlarms();</script>
+</body>
+</html>
