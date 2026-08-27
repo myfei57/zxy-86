@@ -12,6 +12,9 @@ func (t *Tank) Fill(s *uht.Sterilizer, volume float64) error {
 	if s == nil {
 		return errors.New("missing sterilizer")
 	}
+	if !s.ConfirmedNow() {
+		return uht.ErrSterilizationNotConfirmed
+	}
 	if t.Latch.EngagedState() {
 		return ErrAsepticNotReady
 	}
@@ -23,6 +26,9 @@ func (t *Tank) Fill(s *uht.Sterilizer, volume float64) error {
 func (t *Tank) Refill(s *uht.Sterilizer, volume float64) error {
 	if s == nil {
 		return errors.New("missing sterilizer")
+	}
+	if !s.ConfirmedNow() {
+		return uht.ErrSterilizationNotConfirmed
 	}
 	if t.Latch.EngagedState() {
 		return ErrAsepticNotReady
