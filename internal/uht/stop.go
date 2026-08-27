@@ -14,6 +14,7 @@ func (s *Sterilizer) Stop() error {
 	}
 	s.Stopped = true
 	s.Running = false
+	s.StopConfirmed = true
 	s.State = ns.StateStopping
 	return nil
 }
